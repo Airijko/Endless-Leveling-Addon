@@ -30,7 +30,7 @@ def hytaleInstallPath = providers.provider { "${hytaleHome}/install/${patchline}
 boolean ci = System.getenv('CI') == 'true'
 def serverJarOverride = providers.gradleProperty('hytaleServerJar')
 def hytaleServer = serverJarOverride.isPresent() ? files(serverJarOverride.get())
-        : ci ? 'com.hypixel.hytale:Server:0.7.0-pre.5.1'
+        : ci ? 'com.hypixel.hytale:Server:0.8.0-pre.8'
         : files("${hytaleInstallPath.get()}/Server/HytaleServer.jar")
 
 repositories {
